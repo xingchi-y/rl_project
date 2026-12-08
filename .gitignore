@@ -1,0 +1,26 @@
+# Python environments, bytecode, and tool caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local IDE and macOS files
+/.idea/
+/.vscode/
+.DS_Store
+
+# Local environment variables
+/.env
+/.env.*
+!/.env.example
+
+# Training artifacts. Keep runs/ event logs and figures/ for reproducibility.
+/runs/
+
+# Generated report exports and LaTeX build files
+/output/

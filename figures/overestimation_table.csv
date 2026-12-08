@@ -1,0 +1,9 @@
+algorithm,seed,num_evals,mean_overestimation,final_overestimation
+DQN,1,7,2.3209,2.0627
+DQN,2,7,0.9914,1.0313
+DQN,3,7,1.0667,1.3595
+DQN,mean±std,,1.4597±0.7468,1.4845±0.5269
+Double DQN,1,7,0.6322,0.7786
+Double DQN,2,7,0.4648,1.2601
+Double DQN,3,7,0.3001,0.2690
+Double DQN,mean±std,,0.4657±0.1660,0.7692±0.4956
